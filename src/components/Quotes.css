@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 20px;
+}
+
+
+.quote-card {
+    width: 650px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    color: white;
+    transition: 0.3s;
+}
+
+.quote-card:hover {
+    transform: scale(1.02);
+}
+
+
+.top-section {
+    margin-bottom: 30px;
+}
+
+.top-section h1 {
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.right-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+
+button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.05);
+}
+
+
+.quote-section {
+    position: relative;
+    padding: 20px;
+}
+
+.quote-text {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.author {
+    display: block;
+    text-align: right;
+    margin-top: 20px;
+    opacity: 0.8;
+}
+
+
+.heart {
+    position: absolute;
+    right: 10px;
+    top: 0;
+    font-size: 20px;
+    background: none;
+}
+
+.heart {
+    position: absolute;
+    right: 10px;
+    top: 0;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    opacity: 0.4;
+    transition: 0.3s;
+}
+
+.heart:hover {
+    transform: scale(1.2);
+}
+
+.heart.liked {
+    opacity: 1;
+    color: red;
+}
+
+
+.liked-container {
+    width: 650px;
+    margin: 40px auto;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+
+    border-radius: 15px;
+    color: white;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+
+    transition: 0.3s;
+}
+
+.liked-container:hover {
+    transform: scale(1.01);
+}
+
+.liked-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+
+.liked-card {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    padding: 15px;
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+
+    backdrop-filter: blur(8px);
+}
+
+
+.liked-card:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+
+.liked-card p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.liked-card span {
+    display: block;
+    text-align: right;
+    font-size: 14px;
+    opacity: 0.8;
+}
